@@ -7,15 +7,16 @@ status: scaffolded
 
 # STATUS — BACK Online
 
-**Phase:** scaffolded
-**Real:** layout, palette, type-scale, components, build pipeline, accessibility primitives, GH Actions skeleton.
-**Placeholder:** every paragraph of policy copy, every named person, every metric, the email-capture endpoint, the canonical domain.
+**Phase:** scaffold-with-content (pre-Antigravity content fill, 2026-05-01).
+**Real:** layout, palette, type-scale, components, build pipeline, accessibility primitives, GH Actions skeleton, hero + structure copy on `/`, positions intro, footer with Canzuk Ltd entity.
+**Still placeholder:** email-capture endpoint, canonical domain, OG image, Vercel hookup.
+**Matt-only (untouched by this pass):** `src/pages/case.astro` (polling figures must be real, not invented), `src/pages/people.astro` (signatories only as confirmed).
 
 ## Gaps requiring Matt's hands
 
 1. **Domain.** `back.canzuk.com` is the working assumption. Confirm or replace in `astro.config.mjs` and `README.md`.
-2. **Mission paragraph.** `src/pages/index.astro` hero — replace placeholder lede.
-3. **Policy positions.** All six sections in `src/pages/positions.astro`.
+2. **Mission paragraph.** Hero on `/` filled with non-claim structure copy on 2026-05-01; Matt may want to overwrite with his own one-paragraph mission.
+3. **Policy positions.** Section structure on `src/pages/positions.astro` filled with intro lede; six section bodies are still terse layout copy and remain Matt-to-deepen.
 4. **The Case.** Five sections in `src/pages/case.astro`. Polling figures must be sourced from real surveys; do NOT let a content realiser fabricate them.
 5. **People.** `src/pages/people.astro` is empty on purpose. Fill only with confirmed signatories.
 6. **Email capture.** Pick a handler (Buttondown / ConvertKit / Listmonk / self-hosted), set `PUBLIC_SIGNUP_ENDPOINT` in Vercel.
