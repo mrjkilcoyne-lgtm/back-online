@@ -1,0 +1,24 @@
+---
+const year = new Date().getUTCFullYear();
+---
+<footer class="site-footer">
+  <div class="container">
+    <p class="muted">
+      &copy; {year} BACK. <!-- PLACEHOLDER: legal entity / registered campaign body, if any -->
+      Built in the open.
+    </p>
+    <p class="muted small">
+      <a href="/privacy">Privacy</a> · <a href="/contact">Contact</a> · <a href="https://github.com/mrjkilcoyne-lgtm/back-online">Source</a>
+    </p>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    border-top: 1px solid var(--rule);
+    padding-block: 2rem;
+    margin-top: 4rem;
+  }
+  .muted { color: var(--ink-muted); font-size: var(--step--1); }
+  .small { margin-top: 0.5rem; }
+</style>

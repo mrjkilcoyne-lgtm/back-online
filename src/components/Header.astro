@@ -1,0 +1,39 @@
+---
+---
+<header class="site-header">
+  <div class="container row">
+    <a href="/" class="brand" aria-label="BACK home">
+      <span class="brand-mark">BACK</span>
+      <span class="brand-sub">Britain · Australia · Canada · Kiwis</span>
+    </a>
+    <nav aria-label="Primary">
+      <ul>
+        <li><a href="/case">The case</a></li>
+        <li><a href="/positions">Positions</a></li>
+        <li><a href="/people">People</a></li>
+        <li><a href="/join">Join</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<style>
+  .site-header {
+    border-bottom: 1px solid var(--rule);
+    padding-block: 1.25rem;
+    background: var(--bg);
+  }
+  .row {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    flex-wrap: wrap;
+  }
+  .brand { text-decoration: none; color: var(--ink); display: flex; flex-direction: column; }
+  .brand-mark { font-family: var(--font-display); font-size: 1.4rem; font-weight: 700; letter-spacing: 0.02em; }
+  .brand-sub { font-family: var(--font-mono); font-size: 0.7rem; color: var(--ink-muted); letter-spacing: 0.16em; text-transform: uppercase; }
+  nav ul { list-style: none; display: flex; gap: 1.75rem; padding: 0; margin: 0; }
+  nav a { color: var(--ink); text-decoration: none; }
+  nav a:hover { color: var(--crown); }
+</style>

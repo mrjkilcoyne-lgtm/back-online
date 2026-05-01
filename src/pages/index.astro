@@ -1,0 +1,121 @@
+---
+import Base from '../layouts/Base.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+---
+<Base title="BACK — Britain, Australia, Canada, Kiwis">
+  <Header />
+  <main id="main">
+    <section class="section hero">
+      <div class="container">
+        <p class="eyebrow">A campaign for free movement among four nations</p>
+        <h1>Welcome <span class="crown">BACK</span>.</h1>
+        <p class="lede">
+          Four countries. One Crown. A common law, a common language, four
+          constitutions written in the same hand. The case for letting the
+          peoples of Britain, Australia, Canada and the Kiwis live, work and
+          study in each other&rsquo;s nations &mdash; without a visa, without
+          a queue, without an apology.
+        </p>
+        <p>
+          <a class="cta" href="/case">Read the case</a>
+          &nbsp; <a href="/join">or join the list</a>
+        </p>
+        <!-- PLACEHOLDER: Matt to write the actual one-paragraph mission. The above is layout copy. -->
+      </div>
+    </section>
+
+    <hr class="rule container" />
+
+    <section class="section three-up">
+      <div class="container grid-3">
+        <article>
+          <h3>Free to live</h3>
+          <p>
+            <!-- PLACEHOLDER: residency-rights position. Sketch: mutual right of abode, full reciprocity, no points test among the four. -->
+            A right of abode that travels with citizenship. No points test
+            between Auckland and Aberdeen.
+          </p>
+        </article>
+        <article>
+          <h3>Free to work</h3>
+          <p>
+            <!-- PLACEHOLDER: labour-market position. Sketch: mutual recognition of qualifications, single labour market for the four. -->
+            Mutual recognition of qualifications by default. A nurse in
+            Halifax is a nurse in Hobart.
+          </p>
+        </article>
+        <article>
+          <h3>Free to belong</h3>
+          <p>
+            <!-- PLACEHOLDER: civic-rights position. Sketch: voting in local elections, social-security totalisation, healthcare reciprocity. -->
+            Local franchise after a year. Pensions that travel. Healthcare
+            that recognises a fellow citizen.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <hr class="rule container" />
+
+    <section class="section">
+      <div class="container">
+        <h2>The argument, in one paragraph.</h2>
+        <p>
+          <!-- PLACEHOLDER: Matt's actual thesis paragraph. Below is a placeholder that captures the *shape* of the argument. -->
+          For most of the twentieth century, a Briton could move to Sydney,
+          a Canadian to London, a New Zealander to Vancouver, with little
+          more than a passport. We did not lose that world to a vote or a
+          treaty. We lost it to administrative drift. The case for restoring
+          it is not nostalgia &mdash; it is that the four countries already
+          share institutions, courts, languages and labour-market norms that
+          would take a generation to negotiate from scratch. The friction is
+          paperwork. The prize is a four-country free-movement zone of 140
+          million people, voluntarily federated, ungoverned by Brussels,
+          unguarded by Washington, and entirely consistent with each
+          country&rsquo;s sovereign right to set its own immigration rules
+          for everyone else.
+        </p>
+        <p><a href="/case" class="cta">The full case</a></p>
+      </div>
+    </section>
+
+    <section class="section signup">
+      <div class="container">
+        <h2>Stay in the loop.</h2>
+        <p>One email when there&rsquo;s something to say. No spam, ever.</p>
+        <form action={import.meta.env.PUBLIC_SIGNUP_ENDPOINT || '#'} method="post" class="signup-form">
+          <label for="email" class="sr-only">Email address</label>
+          <input id="email" name="email" type="email" required placeholder="you@domain.com" />
+          <button type="submit" class="cta">Sign me up</button>
+        </form>
+        <!-- PLACEHOLDER: wire to actual form-handler (Buttondown / ConvertKit / Listmonk). PUBLIC_SIGNUP_ENDPOINT in .env. -->
+      </div>
+    </section>
+  </main>
+  <Footer />
+</Base>
+
+<style>
+  .hero { padding-top: clamp(3rem, 10vw, 8rem); }
+  .lede { font-size: var(--step-1); max-width: 38ch; color: var(--ink); }
+  .crown { color: var(--crown); }
+  .grid-3 { display: grid; grid-template-columns: repeat(auto-fit, minmax(16rem, 1fr)); gap: 2.5rem; }
+  .signup { background: var(--bg-soft); border-block: 1px solid var(--rule); }
+  .signup-form { display: flex; gap: 0.5rem; flex-wrap: wrap; max-width: 30rem; }
+  .signup-form input {
+    flex: 1; min-width: 14rem;
+    padding: 0.9em 1em;
+    background: var(--bg);
+    color: var(--ink);
+    border: 1px solid var(--rule);
+    border-radius: 2px;
+    font: inherit;
+  }
+  .signup-form input:focus { border-color: var(--crown); outline: none; }
+  .sr-only {
+    position: absolute; width: 1px; height: 1px;
+    padding: 0; margin: -1px; overflow: hidden;
+    clip: rect(0,0,0,0); white-space: nowrap; border: 0;
+  }
+</style>
